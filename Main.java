@@ -37,9 +37,18 @@
 
 
 ///////Les classes
+// public class Main {
+//     public static void main(String[] args){
+//         Animal animal = new Animal("chat", 0);
+//         animal.describe();
+//     }
+// }
+
+/////// l'Heritage
 public class Main {
     public static void main(String[] args){
-        Animal animal = new Animal("chat", 0);
-        animal.describe();
+    Cat cat = new Cat("Chose", 4);
+    cat.describe();
+    cat.speak();
     }
 }
